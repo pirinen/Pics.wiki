@@ -27,3 +27,9 @@ Picking location on map and saving thing values to database
 ![rasp](https://github.com/pirinen/Pics/blob/master/pic4.jpg)
 
 Decibel measurement
+
+---
+### ARCore testing (model from Asset Store)
+![ARCoreKnight](https://github.com/pirinen/Pics/blob/master/ARCoreKnight.png)
+
+Testing ARCore
