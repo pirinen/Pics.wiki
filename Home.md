@@ -33,3 +33,10 @@ Decibel measurement
 ![ARCoreKnight](https://github.com/pirinen/Pics/blob/master/ARCoreKnight.png)
 
 Testing ARCore
+
+---
+### Tulikivi AR application 2018 - thesis
+![app](https://github.com/pirinen/Pics/blob/master/VideoCapture.PNG)
+
+Augmented reality application for Android devices. Made by Unity game engine and Vuforia AR SDK. The model is from Tulikivi's fireplace collection. 
+Thesis (Using Augmented Reality Technologies for Sales Promotion) can be found at: http://urn.fi/URN:NBN:fi:amk-201804255443
